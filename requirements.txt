@@ -1,0 +1,24 @@
+# ============================================
+# Dependencias Python para el Proyecto
+# ============================================
+
+# Data Processing
+polars==1.0.0
+pyarrow>=14.0.0
+
+# Delta Lake
+deltalake==0.15.0
+
+# Database Connections
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Utilities
+python-dotenv==1.0.0
+pendulum==3.0.0
+
+# Data Validation (opcional pero útil)
+pydantic==2.5.0
+
+# Para conexiones de Airflow
+apache-airflow-providers-postgres==5.10.0
